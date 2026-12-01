@@ -1,0 +1,75 @@
+{
+  "companies": [
+    {
+      "id": 1,
+      "name": "MeetUniversity",
+      "domain": "meetuniversity.com",
+      "industry": "International Higher Education & Study Abroad EdTech",
+      "interview_questions_count": 10,
+      "sample_q1": "On meetuniversity.com, MeetUniversity highlights offerings around (research that transforms lives.; we provide the tools to help you achieve your dreams.). Which specific business lines or monetization streams drive the majority of your revenue today\u2014and which are still experimental?",
+      "competitors_count": 8,
+      "competitor_names": [
+        "Shiksha Study Abroad",
+        "Yocket",
+        "LeapScholar",
+        "IDP Education",
+        "LeverageEdu",
+        "ApplyBoard",
+        "Thelearningtips",
+        "Brightmindsguide"
+      ],
+      "approved_sources_count": 28,
+      "signals_collected_count": 15,
+      "report_file": "docs/SAMPLE_REPORTS/meetuniversity_monday_brief.md"
+    },
+    {
+      "id": 2,
+      "name": "PostHog",
+      "domain": "posthog.com",
+      "industry": "Developer Tools & Software Engineering SaaS",
+      "interview_questions_count": 10,
+      "sample_q1": "On posthog.com, PostHog highlights offerings around (PostHog is a single platform for people who build things.; But our approach to building PostHog is very different.). Which specific business lines or monetization streams drive the majority of your revenue today\u2014and which are still experimental?",
+      "competitors_count": 8,
+      "competitor_names": [
+        "Amplitude",
+        "Mixpanel",
+        "Statsig",
+        "LaunchDarkly",
+        "FullStory",
+        "Heap",
+        "Spacelift",
+        "Toolradar"
+      ],
+      "approved_sources_count": 26,
+      "signals_collected_count": 23,
+      "report_file": "docs/SAMPLE_REPORTS/posthog_monday_brief.md"
+    },
+    {
+      "id": 3,
+      "name": "Razorpay",
+      "domain": "razorpay.com",
+      "industry": "Fintech & Payments Infrastructure",
+      "interview_questions_count": 10,
+      "sample_q1": "On razorpay.com, Razorpay highlights offerings around (Razorpay - Best Payment Solution for Online Payments India; Payments with Razorpay.). Which specific business lines or monetization streams drive the majority of your revenue today\u2014and which are still experimental?",
+      "competitors_count": 6,
+      "competitor_names": [
+        "Cashfree Payments",
+        "PayU India",
+        "PhonePe Payment Gateway",
+        "Juspay",
+        "Stripe India",
+        "Payoneer"
+      ],
+      "approved_sources_count": 25,
+      "signals_collected_count": 29,
+      "report_file": "docs/SAMPLE_REPORTS/razorpay_monday_brief.md"
+    }
+  ],
+  "monthly_audit_ids": [
+    1
+  ],
+  "weekly_job_brief_ids": [
+    4
+  ],
+  "total_signals_across_demos": 76
+}
